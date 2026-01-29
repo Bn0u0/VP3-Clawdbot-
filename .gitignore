@@ -69,3 +69,6 @@ USER.md
 
 # local tooling
 .serena/
+
+# macOS dotfiles on non-HFS+ volumes
+._*
